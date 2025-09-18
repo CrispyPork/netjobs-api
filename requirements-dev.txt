@@ -1,0 +1,7 @@
+-r requirements.txt
+
+pytest>=8.0,<9
+pytest-django>=4.8,<5
+factory_boy>=3.3,<4
+black>=24.3,<25
+isort>=5.13,<6
